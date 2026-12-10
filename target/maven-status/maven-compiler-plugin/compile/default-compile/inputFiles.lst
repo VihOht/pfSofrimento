@@ -1,0 +1,8 @@
+/home/vihoht/Code/projects/pfJava1/src/main/java/com/pfJava/app/PfJavaApplication.java
+/home/vihoht/Code/projects/pfJava1/src/main/java/com/pfJava/app/config/WebSecurityConfig.java
+/home/vihoht/Code/projects/pfJava1/src/main/java/com/pfJava/app/controller/TarefaController.java
+/home/vihoht/Code/projects/pfJava1/src/main/java/com/pfJava/app/entity/CreateTarefaDTO.java
+/home/vihoht/Code/projects/pfJava1/src/main/java/com/pfJava/app/entity/Tarefa.java
+/home/vihoht/Code/projects/pfJava1/src/main/java/com/pfJava/app/entity/TarefaPrioridade.java
+/home/vihoht/Code/projects/pfJava1/src/main/java/com/pfJava/app/repository/TarefaRepository.java
+/home/vihoht/Code/projects/pfJava1/src/main/java/com/pfJava/app/service/TarefaService.java

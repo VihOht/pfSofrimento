@@ -1,0 +1,8 @@
+com/pfJava/app/PfJavaApplication.class
+br/insper/tarefas/config/WebSecurityConfig.class
+com/pfJava/app/entity/TarefaPrioridade.class
+com/pfJava/app/controller/TarefaController.class
+com/pfJava/app/repository/TarefaRepository.class
+com/pfJava/app/entity/CreateTarefaDTO.class
+com/pfJava/app/entity/Tarefa.class
+com/pfJava/app/service/TarefaService.class
